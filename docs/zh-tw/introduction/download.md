@@ -32,7 +32,7 @@ If you need, you can download older versions of Office Tool Plus:
 你也可以使用 winget 安裝 Office Tool Plus：
 
 ```powershell
-winget install Yerong.OfficeToolPlus
+winget install Yerong.OfficeToolPlus --scope machine
 ```
 
 **請以管理員權限運行 `winget install` 命令，否則將無法創建符號鏈接，並且你將無法使用以下命令運行 Office Tool Plus。**

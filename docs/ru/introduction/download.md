@@ -32,7 +32,7 @@ irm https://officetool.plus | iex
 Вы также можете установить Office Tool Plus с помощью winget:
 
 ```powershell
-winget install Yerong.OfficeToolPlus
+winget install Yerong.OfficeToolPlus --scope machine
 ```
 
 **Команду `winget install` необходимо запускать с правами администратора, иначе символическая ссылка не будет создана, и вы не сможете запускать Office Tool Plus следующими командами.**
